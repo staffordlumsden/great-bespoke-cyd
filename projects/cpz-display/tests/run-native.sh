@@ -9,3 +9,4 @@ cxx=(clang++ -std=c++17 -Wall -Wextra -Werror -fsanitize=address,undefined -fno-
 "${cxx[@]}" "$root/tests/test_ui.cpp" "$root/firmware/main/ui.cpp" "$root/firmware/main/cpz_protocol.cpp" -o "$out/test_ui"
 "$out/test_ui"
 printf '%s\n' 'PASS: CPZDisplay protocol CRC/framing/RLE and 320x240 UI bounds/themes'
+PYTHONPATH="$root/companion" python3 "$root/companion/test_daemon.py"

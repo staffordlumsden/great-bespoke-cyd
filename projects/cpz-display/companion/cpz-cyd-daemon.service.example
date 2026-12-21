@@ -1,0 +1,12 @@
+[Unit]
+Description=CPZ-CYD v1 USB-UART Display Daemon
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/great-bespoke-cyd/projects/cpz-display/companion/cpz_cyd_daemon.py --port /dev/serial/by-id/usb-REPLACE_WITH_CYD_DEVICE --baud 921600 --mode mirror
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
