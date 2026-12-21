@@ -1,0 +1,9 @@
+{
+  "project": "CPZDisplay",
+  "version": "0.1.0",
+  "size_bytes": 312928,
+  "sha256": "8d48d24da0ec03021961eecd5c044e4fc8fe398e861aaf4a3bfdba58b979dbe7",
+  "chip": "esp32",
+  "slot_size": 1769472,
+  "image": "CPZDisplay-0.1.0.bin"
+}

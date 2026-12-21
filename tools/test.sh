@@ -11,5 +11,6 @@ bash projects/usage/tests/run-native.sh
 bash projects/led-micro/tests/run-native.sh
 bash projects/quicknote-micro/tests/run-native.sh
 bash projects/weather-micro/tests/run-native.sh
+bash projects/cpz-display/tests/run-native.sh
 bash projects/deck-micro/tests/run-native.sh
 python3 tools/validate_public.py
