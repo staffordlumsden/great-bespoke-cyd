@@ -1,0 +1,18 @@
+{
+  "profile_id": "mac_home",
+  "title": "Mac Desktop",
+  "grid": { "cols": 3, "rows": 2 },
+  "pages": [
+    {
+      "name": "Core",
+      "tiles": [
+        { "slot": 0, "label": "Mute", "action_id": "audio.mic_toggle", "stateful": true },
+        { "slot": 1, "label": "Terminal", "action_id": "app.open_terminal" },
+        { "slot": 2, "label": "Build", "action_id": "dev.run_build" },
+        { "slot": 3, "label": "Status", "action_id": "sys.status_ping", "stateful": true },
+        { "slot": 4, "label": "Lock", "action_id": "sys.lock_screen" },
+        { "slot": 5, "label": "Reload", "action_id": "deck.refresh_state" }
+      ]
+    }
+  ]
+}

@@ -49,8 +49,8 @@ html[data-theme=light] .capture-light{display:block!important}
 .release-badge{background:var(--amber);color:var(--bg);padding:4px 8px;border-radius:4px}
 .release-banner h2{font-size:30px;margin:0 0 8px}
 .release-intro{color:var(--muted);margin:0 0 20px}
-.featured-releases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.featured-app{display:grid;grid-template-columns:136px minmax(0,1fr);grid-template-areas:"preview title" "preview summary" "preview actions";grid-template-rows:auto 1fr auto;align-content:start;column-gap:16px;row-gap:10px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.featured-releases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.featured-app{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-areas:"preview title" "preview summary" "preview actions";grid-template-rows:auto 1fr auto;align-content:start;column-gap:14px;row-gap:10px;min-width:0;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
 .featured-title{grid-area:title;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px}
 .featured-title h3{margin:0;font-size:23px}
 .featured-title .tag{font-size:12px;padding:2px 6px}

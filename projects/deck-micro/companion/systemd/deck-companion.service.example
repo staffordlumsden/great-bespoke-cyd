@@ -1,0 +1,12 @@
+[Unit]
+Description=deck-micro USB-Serial Companion Daemon
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/env python3 /PATH/TO/REPO/projects/deck-micro/companion/deck_daemon.py --port /dev/serial/by-id/REPLACE_ME --config /PATH/TO/PRIVATE/deck-config.json
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,31 @@
+{
+  "host_id": "mac_home",
+  "profile": "mac_home",
+  "baud": 115200,
+  "actions": {
+    "app.open_terminal": {
+      "kind": "open_app",
+      "app": "Terminal"
+    },
+    "sys.status_ping": {
+      "kind": "command",
+      "argv": ["/usr/bin/true"]
+    },
+    "dev.run_build": {
+      "kind": "command",
+      "argv": ["/bin/echo", "build-triggered"]
+    },
+    "audio.mic_toggle": {
+      "kind": "command",
+      "argv": ["/bin/echo", "mic-toggle-placeholder"]
+    },
+    "sys.lock_screen": {
+      "kind": "command",
+      "argv": ["/bin/echo", "lock-placeholder"]
+    }
+  },
+  "state_tiles": [
+    { "id": "audio.mic_toggle", "label": "Mute", "active": false, "color": "blue" },
+    { "id": "sys.status_ping", "label": "Status", "active": true, "color": "green" }
+  ]
+}

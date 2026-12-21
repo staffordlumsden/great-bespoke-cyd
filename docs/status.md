@@ -6,6 +6,7 @@
 | File Server | 0.1.2-clock, 921888 bytes | Upload, download, cancel; themes and readable code; clock helper |
 | Terminal Micro | 0.2.3-headroom, 1376832 bytes | B1/touch/readability; SSH shells on two LAN hosts; high-output remote TUI remains connected; SD install and Run last |
 | LED Micro | 0.1.0, 306240 bytes | User confirms SD install, primary colours, brightness, on/off, flashing/alternations/speed, white flashlight, LED off on Console return and Run last starting off |
+| Deck Micro | 0.1.0, 293760 bytes | Candidate — wired USB-Serial NDJSON macro deck for macOS/Linux (including Raspberry Pi CM0 / M5Stack Cardputer Zero class companions). Native ASan/UBSan protocol, profile and 320×240 UI tests pass; pinned ESP-IDF build and SD package verified. Physical Console install, live tap/ack, and multi-host switching remain pending. |
 
 Evidence is user-observed acceptance plus private redacted-result records;
 raw UART, network identities and credentials are deliberately not published.

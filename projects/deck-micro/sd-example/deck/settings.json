@@ -1,0 +1,6 @@
+{
+  "baud": 115200,
+  "fallback_profile": "mac_home",
+  "backlight": 100,
+  "idle_dim_s": 300
+}

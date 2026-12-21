@@ -1,0 +1,9 @@
+{
+  "project": "DeckMicro",
+  "version": "0.1.0",
+  "size_bytes": 293760,
+  "sha256": "1b05aefb22d5c609ff6ca7bd4c85cbd1e95cb090fa9cc24988a6d0c43de6e8d0",
+  "chip": "esp32",
+  "slot_size": 1769472,
+  "image": "DeckMicro-0.1.0.bin"
+}
